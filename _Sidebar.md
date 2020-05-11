@@ -1,3 +1,3 @@
 * [Home](home)
 * Quick Starts
- * [Getting Started](getting-started)
+    * [Getting Started](getting-started)
